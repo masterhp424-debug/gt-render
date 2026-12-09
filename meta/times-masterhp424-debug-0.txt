@@ -1,0 +1,4 @@
+FRAME 11059 F02d took 303.1s total 303.1s
+FRAME 11061 F02d took 305.9s total 609.0s
+FRAME 11063 F02d took 294.5s total 903.6s
+FRAME 11063 F02d took 286.6s total 1190.2s
