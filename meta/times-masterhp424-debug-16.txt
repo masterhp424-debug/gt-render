@@ -1,0 +1,4 @@
+FRAME 12485 F04b took 527.3s total 527.3s
+FRAME 12487 F04b took 525.3s total 1052.6s
+FRAME 12487 F04b took 526.3s total 1578.9s
+FRAME 12487 F04b took 525.6s total 2104.5s
